@@ -1,0 +1,12 @@
+﻿# Local RAG artifacts & databases
+enterprise_chroma_db/
+bm25_chunks.pkl
+*.pdf
+
+# Python & Streamlit
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
