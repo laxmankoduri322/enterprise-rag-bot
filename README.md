@@ -3,7 +3,7 @@
 A Retrieval-Augmented Generation (RAG) web application that answers questions strictly from uploaded company PDFs and manuals with page-level source citations.
 
 ## Live Demo
-- **App URL:** https://your-live-app-url.streamlit.app
+- **App URL:** https://YOUR-ACTUAL-APP.streamlit.app
 
 ## Tech Stack
 - **Frontend:** Streamlit
